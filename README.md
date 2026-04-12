@@ -26,8 +26,8 @@ It includes two modes:
 ## 🚀 Installation & Setup
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
+git clone https://github.com/ramveil/SQL-Injection-and-Stored-XSS-Vulnerabilities-in-BEM-Web-Apps.git
+cd SQL-Injection-and-Stored-XSS-Vulnerabilities-in-BEM-Web-Apps
 
 python -m venv venv
 .\venv\Scripts\activate   # Windows
